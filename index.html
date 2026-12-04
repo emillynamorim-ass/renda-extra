@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Renda Extra Sem Criar Nada Novo — Emillyn Amorim</title>
+<meta name="description" content="Cartilha prática com passo a passo de 7 dias pra começar a monetizar o perfil que tu já tem: afiliação, publi e permuta. Por Emillyn Amorim. R$57, pagamento único.">
+<meta property="og:title" content="Renda Extra Sem Criar Nada Novo">
+<meta property="og:description" content="Afiliação, publi e permuta com o número de seguidores que tu tem hoje. Cartilha de R$57.">
+<meta property="og:url" content="https://emillynamorim-ass.github.io/renda-extra/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Padrão Visual Emillyn v1 — mesmo molde da página do Meu Negócio em Um Lugar.
+   O produto aparece desenhado na tela: a capa da cartilha e uma página por trás. */
+:root{
+  --creme:#F3EEE6; --papel:#FBF8F3; --areia:#EFE8DE; --linha:#E4DBCF;
+  --cafe:#231A17; --espresso:#2B1F1C; --taupe:#857770;
+  --rose:#B4566A; --rose-esc:#8F3F52; --rose-suave:#F1E0E0; --blush:#E9C3BF; --rose-claro:#D98A98; --creme-capa:#F3ECE4;
+  --verde:#4A7A58; --verde-s:#E1EBDF; --mostarda:#946F1D; --mostarda-s:#F3E9CF; --azul:#3D5D8D; --azul-s:#DFE6F0; --roxo:#6B5591; --roxo-s:#E8E2EF;
+  --terracota:#A8453F; --terracota-s:#F5DFDB;
+  --serif:'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+  --sans:'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--creme);color:var(--cafe);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--rose-esc)}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px, env(safe-area-inset-left,0px)) max(20px, env(safe-area-inset-right,0px))}
+.estreito{max-width:680px}
+section{padding-block:72px}
+.rotulo{display:block;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:14px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(44px,7.4vw,76px);line-height:.98}
+h2{font-size:clamp(34px,5vw,50px);line-height:1.02;margin-bottom:20px}
+h3{font-size:25px;line-height:1.1;margin-bottom:6px}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--rose)}
+p{margin-bottom:14px}
+.lead{font-size:18px;color:var(--cafe)}
+.sec{color:var(--taupe);font-size:14px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--rose);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 28px;border-radius:9px;border:0;cursor:pointer;min-height:56px;transition:background .15s}
+.btn:hover{background:var(--rose-esc)}
+.btn:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
+.btn .preco{font-weight:700;border-left:1px solid rgba(255,255,255,.4);padding-left:12px}
+.micro{font-size:13px;color:var(--taupe);margin-top:12px}
+
+/* topo */
+.topo{padding-block:22px;border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.marca{font-family:var(--serif);font-size:22px}
+.topo a{color:var(--cafe);text-decoration:none;font-weight:600}
+
+/* hero */
+.hero{padding-top:56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{margin-bottom:22px}
+.hero .lead{max-width:520px;margin-bottom:28px}
+
+/* a cartilha desenhada: página da tabela atrás, capa na frente */
+.cartilha{position:relative;margin:0 auto;width:min(100%,440px);aspect-ratio:210/230;container-type:inline-size}
+.folha{position:absolute;width:64%;aspect-ratio:210/297;border-radius:6px;box-shadow:0 18px 40px rgba(35,26,23,.18),0 2px 6px rgba(35,26,23,.08);overflow:hidden}
+.folha.atras{right:0;top:0;background:var(--creme);border:1px solid var(--linha);transform:rotate(4deg);padding:9% 8%}
+.folha.capa{left:0;bottom:0;background:var(--espresso);color:var(--creme-capa);transform:rotate(-3deg);padding:0 9%;display:flex;flex-direction:column;justify-content:center}
+.folha .r{font-size:2cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe)}
+.folha.capa .r{color:var(--blush)}
+.folha.capa b{font-family:var(--serif);font-weight:400;font-size:7.6cqw;line-height:1;margin:2.4cqw 0 2.8cqw;display:block}
+.folha.capa b em{color:var(--rose-claro);font-style:italic}
+.folha.capa p{font-size:2.8cqw;line-height:1.35;opacity:.85;margin:0}
+.folha.capa .selo-capa{margin-top:3.6cqw;border:1px solid rgba(243,236,228,.25);border-radius:8px;padding:2cqw 2.4cqw;font-family:var(--serif);font-size:3.4cqw;line-height:1.15}
+.folha.capa .selo-capa em{color:var(--rose-claro)}
+.folha.atras .t{font-family:var(--serif);font-size:4.8cqw;line-height:1.05;margin:6px 0 10px}
+.folha.atras .t em{color:var(--rose);font-style:italic}
+.mini{list-style:none;display:grid;gap:1.4cqw;font-size:2.1cqw;line-height:1.3}
+.mini li{background:var(--papel);border:1px solid var(--linha);border-radius:5px;padding:1.2cqw 1.6cqw 1.2cqw 4.4cqw;position:relative}
+.mini li::before{content:'';position:absolute;left:1.4cqw;top:1.5cqw;width:1.8cqw;height:1.8cqw;border:1px solid var(--taupe);border-radius:2px}
+
+/* passo a passo dos 7 dias */
+.dias{list-style:none;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:10px}
+.dias li{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:16px 14px;font-size:15px}
+.dias li b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;color:var(--rose);margin-bottom:8px}
+.dias li span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe);margin-bottom:6px}
+.aviso{margin-top:22px;background:var(--papel);border:1px solid var(--linha);border-left:4px solid var(--mostarda);border-radius:14px;padding:14px 18px;font-size:15px}
+
+/* dor */
+.dor{background:var(--papel);border-block:1px solid var(--linha)}
+.lista-dor{list-style:none;display:grid;gap:12px;margin:26px 0}
+.lista-dor li{background:var(--creme);border:1px solid var(--linha);border-left:4px solid var(--mostarda);border-radius:14px;padding:14px 18px}
+.fecho{font-family:var(--serif);font-size:28px;line-height:1.15}
+
+/* história */
+.citacao{border-left:4px solid var(--rose);background:var(--papel);border-radius:0 14px 14px 0;padding:14px 18px;margin:18px 0;font-family:var(--serif);font-size:23px;line-height:1.2}
+.marcas{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.marcas span{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:var(--areia);color:var(--taupe)}
+
+/* conteúdo */
+.dentro{background:var(--papel);border-block:1px solid var(--linha)}
+.dentro-topo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
+.itens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.item{background:var(--creme);border:1px solid var(--linha);border-radius:14px;padding:18px 18px 16px}
+.item .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.item p{font-size:15px;color:var(--cafe);margin:0}
+.item.destaque{border-left:4px solid var(--rose)}
+.pv{background:var(--verde-s);color:var(--verde)} .pm{background:var(--mostarda-s);color:var(--mostarda)} .pr{background:var(--rose-suave);color:var(--rose-esc)}
+.pa{background:var(--azul-s);color:var(--azul)} .px{background:var(--roxo-s);color:var(--roxo)} .pt{background:var(--terracota-s);color:var(--terracota)}
+.frase-dela{margin-top:28px;text-align:center;font-family:var(--serif);font-size:clamp(24px,3.4vw,32px);line-height:1.2}
+.frase-dela em{color:var(--rose);font-style:italic}
+.frase-dela small{display:block;font-family:var(--sans);font-size:13px;color:var(--taupe);margin-top:8px}
+
+/* como funciona */
+.passos{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
+.passos li{counter-increment:p;border-top:1px solid var(--linha);padding-top:16px}
+.passos li::before{content:counter(p);display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--rose);margin-bottom:8px}
+
+/* pra quem */
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.caixa{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:20px 22px}
+.caixa.sim{border-left:4px solid var(--verde)} .caixa.nao{border-left:4px solid var(--taupe)}
+.caixa ul{list-style:none;display:grid;gap:9px;margin-top:10px}
+.caixa li{padding-left:22px;position:relative;font-size:15px}
+.caixa li::before{content:'';position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:2px;background:var(--verde)}
+.caixa.nao li::before{background:var(--taupe)}
+
+/* oferta */
+.oferta{background:var(--espresso);color:var(--creme-capa)}
+.oferta .rotulo{color:var(--blush)}
+.oferta h2 em{color:var(--rose-claro)}
+.oferta .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cartao{background:var(--papel);color:var(--cafe);border-radius:22px;padding:28px}
+.cartao ul{list-style:none;display:grid;gap:10px;margin:6px 0 22px}
+.cartao li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.cartao li i{width:16px;height:16px;border-radius:4px;background:var(--verde-s);border:1.5px solid var(--verde);flex:none;margin-top:4px;position:relative}
+.cartao li i::after{content:'';position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid var(--verde);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.valor{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.valor b{font-family:var(--serif);font-weight:400;font-size:64px;line-height:1}
+.valor span{color:var(--taupe);font-size:14px}
+.cartao .btn{width:100%;margin-top:16px}
+.garantia{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--linha);font-size:14px;color:var(--taupe)}
+.garantia b{color:var(--cafe)}
+.selo{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--verde);color:var(--verde);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+
+/* perguntas */
+.faq details{border-bottom:1px solid var(--linha);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-family:var(--serif);font-size:28px;line-height:.8;color:var(--rose)}
+.faq details[open] summary::after{content:'–'}
+.faq details p{margin:10px 0 0;color:var(--cafe)}
+.faq summary:focus-visible{outline:2px solid var(--blush);outline-offset:4px}
+
+/* final */
+.final{text-align:center}
+.final h2{max-width:720px;margin-inline:auto}
+.rodape{border-top:1px solid var(--linha);padding-block:28px 110px;font-size:13px;color:var(--taupe)}
+.rodape .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* botão fixo no celular */
+.fixo{display:none}
+
+@media (max-width:860px){
+  section{padding-block:56px}
+  .hero{padding-top:36px}
+  .hero .wrap,.dentro-topo,.oferta .wrap,.quem{grid-template-columns:1fr;gap:28px}
+  .itens,.passos,.dias{grid-template-columns:1fr}
+  .dias li{display:grid;grid-template-columns:44px 1fr;column-gap:10px;align-items:start}
+  .dias li b{grid-row:span 2;margin:0}
+  .btn{width:100%}
+  .cartilha{width:min(86%,360px)}
+  .fixo{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:12px;align-items:center;justify-content:space-between;
+    background:var(--papel);border-top:1px solid var(--linha);
+    padding:10px max(16px, env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px));
+    transform:translateY(110%);transition:transform .2s}
+  .fixo.on{transform:none}
+  .fixo .nome{font-size:13px;line-height:1.3}
+  .fixo .nome b{display:block;font-family:var(--serif);font-weight:400;font-size:22px}
+  .fixo .btn{width:auto;min-height:48px;padding:12px 20px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <span class="marca">Emillyn Amorim</span>
+    <a href="#oferta">R$57 · garantir a minha</a>
+  </div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">Cartilha prática · plano de 7 dias</span>
+      <h1>Renda extra sem criar <em>nada novo</em></h1>
+      <p class="lead">Tu já indica coisas todo dia e já tem gente que confia em ti. Só não tá recebendo por isso. Essa cartilha te mostra como começar essa semana, com afiliação, publi e permuta, e com o número de seguidores que tu tem hoje.</p>
+      <a class="btn" data-checkout href="https://pay.kiwify.com.br/0MVkjrh">Quero a minha cartilha <span class="preco">R$57</span></a>
+      <p class="micro">Acesso no teu e-mail logo depois do pagamento · pra ler no celular ou imprimir e preencher</p>
+    </div>
+
+    <!-- O produto de verdade: a capa da cartilha e a página do checklist por trás -->
+    <figure class="cartilha" aria-label="A cartilha Renda Extra Sem Criar Nada Novo: a capa escura na frente e, por trás, a página do checklist da semana, com uma tarefa por dia">
+      <div class="folha atras" aria-hidden="true">
+        <span class="r">Checklist final</span>
+        <div class="t">Teu passo a passo <em>da semana</em></div>
+        <ul class="mini">
+          <li>Dia 1 · lista dos 5 produtos</li>
+          <li>Dia 2 · gerar os links</li>
+          <li>Dia 3 · primeiro produto nos stories</li>
+          <li>Dia 4 · anotar os teus números</li>
+          <li>Dia 5 · montar o mídia kit</li>
+          <li>Dia 6 · mandar o script pras marcas</li>
+          <li>Dia 7 · propor uma permuta</li>
+        </ul>
+      </div>
+      <div class="folha capa" aria-hidden="true">
+        <span class="r">Cartilha prática · Emillyn Amorim</span>
+        <b>Renda extra sem criar <em>nada novo</em></b>
+        <p>Afiliação, publi e permuta, com o perfil que tu já tem.</p>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- 2. DOR -->
+<section class="dor">
+  <div class="wrap estreito">
+    <span class="rotulo">Repara se isso acontece contigo</span>
+    <h2>Tu já faz propaganda de graça. <em>Todo dia.</em></h2>
+    <p class="lead">Pensa nos últimos 30 dias:</p>
+    <ul class="lista-dor">
+      <li>Alguém perguntou "onde tu comprou?" e tu mandou o link da loja, sem ganhar nada.</li>
+      <li>Uma marca te ofereceu permuta e tu não soube se aceitava ou não.</li>
+      <li>Te perguntaram "quanto tu cobra?" e tu respondeu "quanto vocês pagam?".</li>
+      <li>Tu vive de uma coisa só e sabe que precisava de mais uma entrada de dinheiro.</li>
+    </ul>
+    <p class="fecho">Não é falta de seguidor. É que ninguém te mostrou o caminho.</p>
+  </div>
+</section>
+
+<!-- 3. HISTÓRIA -->
+<section class="historia">
+  <div class="wrap estreito">
+    <span class="rotulo">Quem escreveu</span>
+    <h2>Meu foco nunca foi publi. Mesmo assim, ela pagou o meu <em>casamento</em></h2>
+    <p>Eu sou a Emillyn, mãe do Pierre e do Peter e mentora de Instagram. O meu trabalho é outro, e mesmo assim eu paguei 90% do meu casamento com publi.</p>
+    <p>Já são mais de 200 marcas no meu currículo, entre elas:</p>
+    <div class="marcas"><span>Dove</span><span>Shopee</span><span>L'Oréal Paris</span></div>
+    <p class="citacao">Isso não veio de ter milhões de seguidores. Veio da naturalidade nas minhas indicações.</p>
+    <p>Eu mostro o que uso de verdade, e as pessoas confiam. A <b>Renda Extra Sem Criar Nada Novo</b> é esse caminho colocado no papel, pra tu seguir em 7 dias.</p>
+  </div>
+</section>
+
+<!-- 4. O QUE VEM DENTRO -->
+<section class="dentro" id="dentro">
+  <div class="wrap">
+    <div class="dentro-topo">
+      <div>
+        <span class="rotulo">O que vem dentro</span>
+        <h2>Três caminhos, <em>uma</em> semana</h2>
+      </div>
+      <p class="lead">19 páginas pra ler, preencher e colocar em prática. Tem espaço pra tu escrever em quase toda página, porque cartilha limpinha não rende nada.</p>
+    </div>
+
+    <div class="itens">
+      <div class="item">
+        <span class="tag pr">Pra deixar na mesa</span>
+        <h3>O mapa da renda extra</h3>
+        <p>Os três caminhos numa página só: o que é, quanto rende e o primeiro passo de cada um.</p>
+      </div>
+      <div class="item">
+        <span class="tag pv">Afiliação</span>
+        <h3>Link no que tu já indica</h3>
+        <p>Como escolher o que indicar, onde achar os produtos e como mostrar no dia a dia sem parecer propaganda.</p>
+      </div>
+      <div class="item">
+        <span class="tag pv">Afiliação</span>
+        <h3>O que soma, não o que concorre</h3>
+        <p>Já vende um serviço? Tu aprende a indicar o que ajuda a tua cliente sem ensinar ela a não precisar mais de ti.</p>
+      </div>
+      <div class="item">
+        <span class="tag pa">Publi</span>
+        <h3>Scripts prontos pra marcas</h3>
+        <p>A mensagem de DM e o e-mail pra chegar na marca, é só trocar pelos teus dados.</p>
+      </div>
+      <div class="item">
+        <span class="tag pa">Publi</span>
+        <h3>Quando a marca responde</h3>
+        <p>O que dizer quando ela só oferece permuta ou manda um orçamento baixo demais.</p>
+      </div>
+      <div class="item">
+        <span class="tag pv">Afiliação</span>
+        <h3>Divulgar o que é real</h3>
+        <p>Por que o produto do dia a dia vende mais, e como deixar o link no caminho sem forçar.</p>
+      </div>
+      <div class="item">
+        <span class="tag px">Mídia kit</span>
+        <h3>Passo a passo, página por página</h3>
+        <p>Da capa até o contato: o que colocar em cada página do teu mídia kit.</p>
+      </div>
+      <div class="item">
+        <span class="tag pt">Antes de fechar</span>
+        <h3>Cuidados pra não ter dor de cabeça</h3>
+        <p>Tudo por escrito, data de pagamento, direito de imagem e como sinalizar a publi.</p>
+      </div>
+      <div class="item destaque">
+        <span class="tag pr">Plano</span>
+        <h3>Passo a passo de 7 dias</h3>
+        <p>Uma tarefa por dia, pra tu sair da leitura e colocar em prática.</p>
+      </div>
+    </div>
+
+    <p class="frase-dela">Eu mostro o que uso de verdade, e as pessoas <em>confiam.</em><small>Emillyn Amorim</small></p>
+  </div>
+</section>
+
+<!-- 4b. PASSO A PASSO -->
+<section class="semana">
+  <div class="wrap">
+    <span class="rotulo">O passo a passo</span>
+    <h2>Uma tarefa por dia, <em>sete dias</em></h2>
+    <p class="lead" style="max-width:640px">A cartilha termina num checklist pra tu marcar. Não precisa fazer tudo de uma vez:</p>
+    <ol class="dias">
+      <li><b>1</b><span>Afiliação</span>Fazer a lista dos 5 produtos que tu já usa e já indicou</li>
+      <li><b>2</b><span>Afiliação</span>Se cadastrar em uma plataforma e gerar os teus links</li>
+      <li><b>3</b><span>Afiliação</span>Mostrar o primeiro produto nos stories, no meio da tua rotina</li>
+      <li><b>4</b><span>Publi</span>Anotar os teus números reais de reels e stories</li>
+      <li><b>5</b><span>Publi</span>Montar o teu mídia kit, página por página</li>
+      <li><b>6</b><span>Publi</span>Mandar o script pras 5 marcas da tua lista</li>
+      <li><b>7</b><span>Permuta</span>Escolher algo que tu ia pagar esse mês e propor uma permuta</li>
+    </ol>
+    <p class="aviso">A cartilha te dá o caminho e as ferramentas. Ela não promete um valor de renda: o que vem depende do teu perfil, do teu nicho e de tu fazer cada passo.</p>
+  </div>
+</section>
+
+<!-- 5. COMO FUNCIONA -->
+<section>
+  <div class="wrap">
+    <span class="rotulo">Como funciona</span>
+    <h2>Em três passos tu já <em>começa</em></h2>
+    <ol class="passos">
+      <li><h3>Garante a tua</h3><p>Paga uma vez, por Pix ou cartão. O acesso chega no teu e-mail logo depois.</p></li>
+      <li><h3>Lê e preenche</h3><p>Lê na ordem e preenche os exercícios. Dá pra ler no celular ou imprimir.</p></li>
+      <li><h3>Segue os 7 dias</h3><p>Uma tarefa por dia, marcando no checklist. É ali que tu sai da leitura e começa a fazer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6. PRA QUEM É -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="quem">
+      <div class="caixa sim">
+        <span class="rotulo" style="margin:0">É pra ti se</span>
+        <ul>
+          <li>Tu tem um perfil e nunca ganhou dinheiro com ele.</li>
+          <li>Tu vive de uma coisa só (um serviço, uma loja, um produto) e quer mais uma entrada.</li>
+          <li>Tu acha que precisa de muito seguidor pra começar.</li>
+          <li>Já te ofereceram publi ou permuta e tu não soube quanto cobrar.</li>
+        </ul>
+      </div>
+      <div class="caixa nao">
+        <span class="rotulo" style="margin:0">Não é pra ti se</span>
+        <ul>
+          <li>Tu já fecha publi todo mês, com tabela de preço e mídia kit prontos.</li>
+          <li>Tu procura dinheiro sem precisar mostrar nada. Aqui o caminho é simples, mas quem faz é tu.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">O caminho inteiro</span>
+      <h2>Começa pelo que tu <em>já faz</em></h2>
+      <p>Tu tem o caminho inteiro numa cartilha só: o que indicar, como mostrar, como falar com a marca e o que fazer em cada um dos próximos 7 dias.</p>
+    </div>
+    <div class="cartao">
+      <span class="rotulo">Renda Extra Sem Criar Nada Novo</span>
+      <ul>
+        <li><i></i>Cartilha completa, 19 páginas com exercícios</li>
+        <li><i></i>Passo a passo de 7 dias, uma tarefa por dia</li>
+        <li><i></i>Scripts prontos pra chegar na marca e pra responder ela</li>
+        <li><i></i>Passo a passo do mídia kit</li>
+        <li><i></i>Cuidados antes de fechar qualquer parceria</li>
+      </ul>
+      <div class="valor"><b>R$57</b><span>pagamento único</span></div>
+      <p class="sec" style="margin:0">Pix ou cartão</p>
+      <a class="btn" data-checkout href="https://pay.kiwify.com.br/0MVkjrh">Quero a minha cartilha</a>
+      <div class="garantia"><span class="selo">7</span><p style="margin:0"><b>Garantia de 7 dias.</b> Se não fizer sentido pra ti, tu pede o reembolso pela própria Kiwify e recebe o valor de volta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PERGUNTAS -->
+<section class="faq">
+  <div class="wrap estreito">
+    <span class="rotulo">Perguntas</span>
+    <h2>Antes de tu <em>garantir</em></h2>
+    <details><summary>Preciso ter muitos seguidores?</summary><p>Não. A cartilha foi feita pra começar com o número de seguidores que tu tem hoje.</p></details>
+    <details><summary>Serve pro meu nicho?</summary><p>Serve pra quem tem um perfil e indica coisas: maquiadora, confeiteira, loja, mãe, criadora de conteúdo e por aí vai. A cartilha tem exemplos de como adaptar pro teu caso.</p></details>
+    <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, a Kiwify manda o acesso pro teu e-mail.</p></details>
+    <details><summary>É curso em vídeo?</summary><p>Não. É uma cartilha pra ler, preencher e colocar em prática no teu tempo. Dá pra ler no celular ou imprimir.</p></details>
+    <details><summary>Quanto eu vou ganhar?</summary><p>Não tem como prometer um valor. O que tu ganha depende do teu perfil, do teu nicho e de tu colocar cada passo em prática. A cartilha te dá o caminho e as ferramentas pra começar em 7 dias.</p></details>
+    <details><summary>E se eu quiser ajuda pra fazer?</summary><p>Na Consultoria de Monetização eu faço isso contigo. É só mandar CONSULTORIA no direct da @emillyn.amorim.</p></details>
+  </div>
+</section>
+
+<!-- 9. FINAL -->
+<section class="final" style="padding-top:24px">
+  <div class="wrap">
+    <h2>O perfil tu já tem. Agora é fazer ele <em>trabalhar por ti.</em></h2>
+    <p class="lead" style="max-width:560px;margin:0 auto 26px">Sem criar nada novo.</p>
+    <a class="btn" data-checkout href="https://pay.kiwify.com.br/0MVkjrh">Quero a minha cartilha <span class="preco">R$57</span></a>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <span>Emillyn Amorim · Renda Extra Sem Criar Nada Novo</span>
+    <span>@emillyn.amorim</span>
+  </div>
+</footer>
+
+<div class="fixo" id="fixo" aria-hidden="true">
+  <div class="nome">Renda Extra Sem Criar Nada Novo<b>R$57</b></div>
+  <a class="btn" data-checkout href="https://pay.kiwify.com.br/0MVkjrh" tabindex="-1">Quero a minha</a>
+</div>
+
+<script>
+// ===== Link do checkout da Kiwify (produto "Renda Extra Sem Criar Nada Novo", criado em 04/12/2026) =====
+var CHECKOUT_KIWIFY = 'https://pay.kiwify.com.br/0MVkjrh';
+
+(function(){
+  // Leva os parâmetros de anúncio (utm, fbclid) até o checkout, pra Kiwify saber de qual criativo veio a venda
+  var params = location.search.replace(/^\?/, '');
+  if (CHECKOUT_KIWIFY) {
+    var url = CHECKOUT_KIWIFY + (params ? (CHECKOUT_KIWIFY.indexOf('?') > -1 ? '&' : '?') + params : '');
+    document.querySelectorAll('[data-checkout]').forEach(function(a){ a.href = url; });
+  }
+  // Botão fixo no celular: aparece depois do topo e some quando a oferta está na tela
+  var fixo = document.getElementById('fixo'), hero = document.querySelector('.hero'), oferta = document.getElementById('oferta');
+  if ('IntersectionObserver' in window && fixo) {
+    var heroVisivel = true, ofertaVisivel = false;
+    var atualiza = function(){ fixo.classList.toggle('on', !heroVisivel && !ofertaVisivel); };
+    new IntersectionObserver(function(e){ heroVisivel = e[0].isIntersecting; atualiza(); }).observe(hero);
+    new IntersectionObserver(function(e){ ofertaVisivel = e[0].isIntersecting; atualiza(); }).observe(oferta);
+  }
+})();
+</script>
+</body>
+</html>
